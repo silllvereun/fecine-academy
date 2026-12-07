@@ -7,7 +7,7 @@ import pages from './generated/pages.json' with { type: 'json' }
 const SITE = 'https://learn.fecine.ai'
 const TITLE = 'FECINE ACADEMY'
 const DESCRIPTION =
-  '처음 시작하는 AI 영상 제작 — 영상 제작의 기초부터 생성형 AI 모델 이해, FECINE 실전 워크플로까지. 누구나 무료로 배우는 온라인 교재.'
+  '마지막 용맥 90초 예고편을 만들며 이야기와 연출을 배우고 자신의 작품으로 이어가는 입문 교재.'
 
 const planned = new Set(pages.filter((p) => p.status === 'planned').map((p) => p.link))
 const item = (text: string, link: string): DefaultTheme.SidebarItem => ({
@@ -15,87 +15,12 @@ const item = (text: string, link: string): DefaultTheme.SidebarItem => ({
   link,
 })
 
-const modelCards = [
-  ['Seedance 2.0 / 2.0 Enterprise', 'seedance-2-0'],
-  ['Seedance 2.0 Fast / Fast Enterprise', 'seedance-2-0-fast'],
-  ['Seedance 2.5 / 2.5 Enterprise', 'seedance-2-5'],
-  ['Kling v3', 'kling-v3'],
-  ['Wan 3.0 / 3.0 Global / 3.0 Prime Global', 'wan-3-0'],
-]
-
 const sidebar: DefaultTheme.SidebarItem[] = [
-  {
-    text: '시작하기',
-    items: [
-      item('어디서 시작할까요?', '/guide/start'),
-      item('연속 프로젝트 「비 오는 정류장」', '/guide/project'),
-      item('무료로 해 볼 수 있는 범위', '/guide/free'),
-    ],
-  },
-  ...structure.parts.map((p) => ({
-    text: `${p.code}. ${p.name}`,
-    collapsed: true,
-    items: [item('PART 소개', `/v1/parts/${p.slug}`), ...p.chapters.map((c) => item(c.title, c.link))],
-  })),
-  {
-    text: '영상 제작 기초',
-    collapsed: true,
-    items: [item('영상 제작 기초 안내', '/v1/foundations/'), ...structure.tracks.foundations.items.map((c) => item(c.title, c.link))],
-  },
-  {
-    text: 'AI 기술 기초',
-    collapsed: true,
-    items: [item('AI 기술 기초 안내', '/v1/ai-basics/'), ...structure.tracks['ai-basics'].items.map((c) => item(c.title, c.link))],
-  },
-  {
-    text: 'AI 모델 가이드',
-    collapsed: true,
-    items: [
-      item('AI 모델 가이드 안내', '/v1/models/'),
-      item('12장 모델을 고르는 7가지 기준', '/v1/chapters/12-choosing-models'),
-      item('13장 크레딧과 비용 계산', '/v1/chapters/13-credits-and-cost'),
-      item('텍스트 생성 AI', '/v1/models/text-ai'),
-      item('이미지 생성 AI', '/v1/models/image-ai'),
-      item('영상 생성 AI', '/v1/models/video-ai'),
-      ...modelCards.map(([t, s]) => item(t, `/v1/models/video/${s}`)),
-      item('모델별 비교와 요금 (부록 A)', '/v1/appendix/a-models-cost'),
-      item('모델 페이지 작성 기준', '/v1/models/template'),
-    ],
-  },
-  {
-    text: '실습 자료실',
-    collapsed: true,
-    items: [
-      item('실습 자료실 안내', '/v1/resources/'),
-      item('예제 대본·프롬프트 모음', '/v1/resources/prompts'),
-      item('영상 제작 체크리스트', '/v1/resources/checklists'),
-      item('다운로드', '/v1/resources/downloads'),
-      item('이미지 레퍼런스', '/v1/resources/image-references'),
-      item('실습 워크북', '/v1/resources/workbook'),
-      item('PDF 교재', '/v1/resources/pdf'),
-    ],
-  },
-  {
-    text: '부록',
-    collapsed: true,
-    items: [item('부록 안내', '/v1/appendix/'), ...structure.appendix.map((a) => item(a.title, a.link))],
-  },
-  {
-    text: '교재 정보',
-    collapsed: true,
-    items: [
-      item('책 소개', '/v1/about/book'),
-      item('인쇄 교재 목차와 커리큘럼', '/v1/about/curriculum'),
-      item('FECINE 제작 흐름', '/v1/about/flow'),
-      item('FECINE 기능 요약', '/v1/about/features-summary'),
-      item('버전과 변경 이력', '/about/versions'),
-      item('집필 현황', '/about/status'),
-      item('확인이 필요한 항목', '/about/verification'),
-      item('페이지 작성 기준', '/about/template'),
-      item('파트너사 강의 진행 가이드', '/v1/instructor/'),
-      item('수업 예산 짜기', '/v1/instructor/budget'),
-    ],
-  },
+ {text:'시작하기',items:[item('프롤로그','/v1/book/00'),item('교재 시작 안내','/guide/start'),item('마지막 용맥 90초 예고편','/guide/project'),item('목차와 학습 경로','/v1/about/curriculum')]},
+ ...structure.parts.map(p=>({text:p.code+' '+p.name,collapsed:true,items:p.chapters.map(c=>item(c.title,c.link))})),
+ {text:'실습 자료',items:[item('원작과 예제의 제공 상태','/v1/resources/source-pack'),item('워크북','/v1/resources/workbook'),item('프롬프트 작성 틀','/v1/resources/prompts'),item('첫 시도와 수정본 비교','/v1/resources/comparison'),item('완료 체크리스트','/v1/resources/checklists'),item('다운로드','/v1/resources/downloads')]},
+ {text:'온라인 보충 안내',collapsed:true,items:[item('FECINE 제작 단계','/guide/service'),item('열람과 제작 비용','/guide/free'),item('영상 제작 기초','/v1/foundations/'),item('AI 제작의 기초','/v1/ai-basics/'),item('모델 선택','/v1/models/'),item('용어집','/v1/appendix/c-glossary'),item('뉴스와 연구 출처','/v1/resources/research')]},
+ {text:'교재 정보',collapsed:true,items:[item('책 소개','/v1/about/book'),item('개정 기록','/about/versions'),item('원고 현황','/about/status'),item('출판 전 확인','/about/verification'),item('수업 진행','/v1/instructor/'),item('제작 예산','/v1/instructor/budget'),item('본문 작성 기준','/about/template')]}
 ]
 
 export default defineConfig({
@@ -106,7 +31,7 @@ export default defineConfig({
   cleanUrls: false,
   lastUpdated: true,
   metaChunk: true,
-  sitemap: { hostname: SITE },
+  sitemap: { hostname: SITE, transformItems: (items) => items.filter(item => !/^v1\/(chapters\/|models\/video\/|parts\/part-0[78]\.html)/.test(item.url)) },
   srcExclude: ['**/README.md', 'public/**'],
 
   head: [
@@ -134,7 +59,7 @@ export default defineConfig({
       ['meta', { property: 'og:title', content: title }],
       ['meta', { property: 'og:description', content: desc }],
     ]
-    if (pageData.frontmatter.status === 'planned') head.push(['meta', { name: 'robots', content: 'noindex' }])
+    if (pageData.frontmatter.status === 'planned' || pageData.frontmatter.legacy) head.push(['meta', { name: 'robots', content: 'noindex' }])
     return head
   },
 
@@ -179,7 +104,7 @@ export default defineConfig({
     siteTitle:
       '<span class="brand-wordmark" role="img" aria-label="FECINE"></span><span class="brand-divider" aria-hidden="true">|</span><span class="brand-sub">ACADEMY</span>',
     nav: [
-      { text: '교재', link: '/v1/parts/part-01', activeMatch: '^/v1/(parts|chapters)/' },
+      { text: '교재', link: '/v1/parts/part-01', activeMatch: '^/v1/(parts|book)/' },
       {
         text: '기초 이론',
         items: [
@@ -192,7 +117,7 @@ export default defineConfig({
       { text: '실습 자료실', link: '/v1/resources/', activeMatch: '^/v1/resources/' },
       { text: '부록', link: '/v1/appendix/', activeMatch: '^/v1/appendix/' },
       {
-        text: 'V1',
+        text: '교재 정보',
         items: [
           { text: '변경 이력', link: '/about/versions' },
           { text: '집필 현황', link: '/about/status' },
@@ -227,6 +152,10 @@ export default defineConfig({
     search: {
       provider: 'local',
       options: {
+        _render(src, env, md) {
+          const html = md.render(src, env)
+          return env.frontmatter?.legacy ? '' : html
+        },
         translations: {
           button: { buttonText: '교재 검색', buttonAriaLabel: '교재 검색' },
           modal: {

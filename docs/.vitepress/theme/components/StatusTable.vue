@@ -16,7 +16,7 @@ const rows = computed(() => (props.status ? pages.filter((p) => p.status === pro
     <tbody>
       <tr v-for="p in rows" :key="p.link">
         <td>{{ p.group }}</td>
-        <td><a :href="withBase(p.link + '.html')">{{ p.title }}</a></td>
+        <td><a :href="withBase(p.link.endsWith('/') ? p.link : p.link + '.html')">{{ p.title }}</a></td>
         <td>
           <span :class="['status-pill', p.status === 'planned' ? 'is-planned' : 'is-published']">
             {{ p.status === 'planned' ? '작성 예정' : '게시' }}

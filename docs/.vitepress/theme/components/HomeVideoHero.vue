@@ -118,7 +118,7 @@ onBeforeUnmount(() => {
       </div>
 
       <div class="home-video-hero__actions" :aria-hidden="!done">
-        <a class="hv-btn hv-btn--brand" :href="withBase('/v1/chapters/01-ai-video-production.html')" :tabindex="done ? 0 : -1">1장부터 읽기</a>
+        <a class="hv-btn hv-btn--brand" :href="withBase('/v1/book/01.html')" :tabindex="done ? 0 : -1">1장부터 읽기</a>
         <a class="hv-btn hv-btn--alt" :href="withBase('/guide/start.html')" :tabindex="done ? 0 : -1">어디서 시작할까요?</a>
       </div>
     </div>
