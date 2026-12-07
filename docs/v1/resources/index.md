@@ -11,6 +11,7 @@ revised: "2026-12-07"
 
 - [원작과 예제의 제공 상태](/v1/resources/source-pack)
 - [실습 워크북](/v1/resources/workbook)
+- [문 앞 장면 네 컷과 참조 이미지 기록](/v1/resources/image-references)
 - [프롬프트 작성 틀](/v1/resources/prompts)
 - [첫 시도와 수정 결과 비교](/v1/resources/comparison)
 - [완료 체크리스트](/v1/resources/checklists)

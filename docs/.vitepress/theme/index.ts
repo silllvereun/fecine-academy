@@ -7,6 +7,7 @@ import DownloadCard from './components/DownloadCard.vue'
 import StatusTable from './components/StatusTable.vue'
 import VideoExample from './components/VideoExample.vue'
 import ChapterGoals from './components/ChapterGoals.vue'
+import DoorFrame from './components/DoorFrame.vue'
 import './custom.css'
 
 export default {
@@ -19,5 +20,6 @@ export default {
     app.component('StatusTable', StatusTable)
     app.component('VideoExample', VideoExample)
     app.component('ChapterGoals', ChapterGoals)
+    app.component('DoorFrame', DoorFrame)
   },
 } satisfies Theme
