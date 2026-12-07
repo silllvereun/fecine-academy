@@ -2,7 +2,7 @@
 title: "실습 자료 다운로드"
 description: "실습 자료 다운로드"
 status: published
-revised: "2026-12-07"
+revised: "2026-12-08"
 ---
 
 # 실습 자료 다운로드
@@ -15,4 +15,4 @@ revised: "2026-12-07"
 - [예산표 CSV](/downloads/v1/fecine-v1-budget-sheet.csv)
 - <a href="/downloads/v1/fecine-v1-troubleshooting-card.md" download>문제 해결 카드</a>
 
-파일 개정일은 2026년 12월 7일입니다. 현재 가격을 미리 채워 놓지 않았습니다. 실제 작업 화면의 금액과 결과를 기록하세요.
+워크북과 프롬프트, 체크리스트는 2026년 12월 8일에 고쳤습니다. 워크북 3번의 90초 편집표를 보며 종이에 장면을 한 줄씩 옮겨 보세요. 예산표에는 작업할 때 화면에 표시되는 금액을 적습니다.

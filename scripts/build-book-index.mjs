@@ -15,7 +15,7 @@ const chapters = Array.from({length:24},(_,i)=>{
 })
 if(chapters.some(c=>!c.title)) throw Error('Missing chapter title')
 const parts=partNames.map((name,i)=>({slug:'part-'+String(i+1).padStart(2,'0'),code:'PART '+String(i+1).padStart(2,'0'),name,chapters:chapters.slice(i*4,i*4+4)}))
-const structure={textbook:'90s-revision',revised:'2026-12-07',parts}
+const structure={textbook:'90s-revision',revised:'2026-12-08',parts}
 const pages=[]
 function walk(dir){
  for(const entry of readdirSync(dir,{withFileTypes:true}).sort((a,b)=>a.name.localeCompare(b.name))){
