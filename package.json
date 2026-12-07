@@ -11,7 +11,9 @@
     "dev": "vitepress dev docs",
     "build": "vitepress build docs",
     "preview": "vitepress preview docs",
-    "check": "node scripts/check-site.mjs"
+    "check": "node scripts/build-book-index.mjs --check && node scripts/check-book.mjs && node scripts/check-site.mjs",
+    "index:book": "node scripts/build-book-index.mjs",
+    "prebuild": "npm run index:book"
   },
   "devDependencies": {
     "markdown-it-container": "4.0.0",

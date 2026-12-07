@@ -2,3 +2,6 @@ node_modules/
 docs/.vitepress/cache/
 docs/.vitepress/dist/
 *.log
+
+# Local isolated revision checkout
+revision-90s/

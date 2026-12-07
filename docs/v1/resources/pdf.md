@@ -1,16 +1,12 @@
 ---
-title: "PDF 교재"
-description: "PDF 교재 — 작성 예정"
-status: planned
-serviceVersion: "1.82.0"
-revised: "2026-11-10"
+title: "인쇄 교재 준비 안내"
+description: "인쇄 교재 준비 안내"
+status: published
+revised: "2026-12-07"
 ---
 
-# PDF 교재
+# 인쇄 교재 준비 안내
 
-<PlannedNotice />
+현재는 개정 본문과 작성용 양식을 온라인 원고로 제공합니다. 인쇄용 PDF와 판매용 최종 조판은 아직 제공하지 않습니다.
 
-## 집필 계획
-
-- 온라인 교재 전체를 인쇄용으로 묶은 PDF
-- 판·개정 번호와 기준 FECINE 버전 표기
+출판 전에는 실제 예제와 비교 이미지, 원작 수록 범위, 출처, 인쇄 가독성, QR 및 보충 자료 주소를 확인합니다. [출판 전 확인 항목](/about/verification)에 남은 자료를 기록합니다.

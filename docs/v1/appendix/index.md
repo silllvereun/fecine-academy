@@ -1,17 +1,14 @@
 ---
-title: "부록"
-description: "자주 바뀌는 정보를 모은 부록"
-status: "published"
-serviceVersion: "1.82.0"
-revised: "2026-11-10"
+title: "보충 자료"
+description: "보충 자료"
+status: published
+revised: "2026-12-07"
 ---
-# 부록
 
-본문(1–33장)은 버전이 바뀌어도 유지되는 내용만 담고, 자주 바뀌는 정보는 이 부록에 모았습니다. 부록 A와 D는 FECINE 버전마다 다시 작성하고, 최신판은 온라인 업데이트로 배포합니다.
+# 보충 자료
 
-| 부록 | 내용 | 기준 | 바뀌는 시점 |
-| --- | --- | --- | --- |
-| A 모델과 비용 | 영상·이미지·텍스트 모델, 크레딧 요금, 충전 | FECINE v1.82.0 | 버전마다 |
-| B 메뉴·버튼 찾아보기 | 화면 이름 → 위치 → 장, 키보드 단축키 | FECINE v1.82.0 | 화면 이름이 바뀔 때 |
-| C 용어집 | 영상·AI·FECINE 용어 | 본문 | 개정판 |
-| D 향후 기능 | 아직 없는 기능과 지금의 대안 | FECINE v1.82.0 | 기능이 출시되면 본문으로 옮김 |
+- [모델과 비용 확인](/v1/appendix/a-models-cost)
+- [제작 단계별 안내](/v1/appendix/b-menu-index)
+- [용어집](/v1/appendix/c-glossary)
+- [서비스 변경 확인](/v1/appendix/d-future)
+- [뉴스와 연구 출처](/v1/resources/research)

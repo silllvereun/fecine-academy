@@ -2,48 +2,42 @@
 layout: home
 title: 처음 시작하는 AI 영상 제작
 titleTemplate: FECINE ACADEMY
-description: 영상 제작의 기초부터 생성형 AI 모델 이해, FECINE 실전 워크플로까지. 로그인 없이 누구나 무료로 배우는 AI 영상 제작 온라인 교재.
-
+description: 마지막 용맥 90초 예고편을 만들며 이야기와 화면, 소리를 배우고 자신의 작품으로 이어가는 입문 교재.
 features:
-  - title: AI 영상 제작 시작하기
-    details: AI 영상 제작이 무엇인지 알고, FECINE에 들어가 첫 작품을 만듭니다.
-    link: /v1/parts/part-01
-    linkText: PART 01
-  - title: 처음 만드는 나의 첫 영상
-    details: 예제 작품 「비 오는 정류장」을 기획부터 내보내기까지 한 흐름으로 따라 합니다.
+  - title: 처음에는 한 장면부터
+    details: 작은 목표를 정하고 첫 결과에서 잘된 점과 바꿀 점을 찾아요.
+    link: /v1/book/00
+    linkText: 프롤로그 읽기
+  - title: 마지막 용맥 90초 예고편
+    details: 준비 자료를 읽고 이미지를 만든 뒤 장면을 연결해 예고편을 완성해요.
     link: /guide/project
-    linkText: 연속 프로젝트 보기
-  - title: AI 모델 알아보기
-    details: 텍스트·이미지·영상 AI의 역할과 모델을 고르는 7가지 기준, 비용 계산법을 배웁니다.
-    link: /v1/models/
-    linkText: AI 모델 가이드
-  - title: 영상 제작 기술 배우기
-    details: 샷·컷·장면·시퀀스, 카메라 언어, 빛과 색, 소리, 이야기 구조를 익힙니다.
-    link: /v1/foundations/
-    linkText: 영상 제작 기초
-  - title: 실전 프로젝트 따라 하기
-    details: 시네마틱 영상, 제품 홍보 영상, 대사가 있는 단편을 혼자서 완성합니다.
-    link: /v1/parts/part-07
-    linkText: PART 07
-  - title: 실습 자료 다운로드
-    details: 예제 대본·프롬프트, 체크리스트, 예산 점검표, 문제 해결 카드를 받습니다.
+    linkText: 제작 과정 보기
+  - title: 영상과 콘텐츠의 시대
+    details: 시장 자료와 미래 전망을 살펴보고 창작을 시작할 이유를 찾아요.
+    link: /v1/book/01
+    linkText: 1장 읽기
+  - title: 이야기와 연출
+    details: 관객에게 전할 내용을 정하고 구도와 빛, 소리와 편집을 배워요.
+    link: /v1/parts/part-02
+    linkText: 이야기 구성 배우기
+  - title: 짧은 영상과 긴 영상
+    details: 완성본을 티저로 재구성하고 긴 영상의 흐름을 설계해요.
+    link: /v1/parts/part-05
+    linkText: 형식 확장하기
+  - title: 내 작품과 제작 기록
+    details: 워크북에 선택과 수정을 기록하고 자신의 소재로 작품을 만들어요.
     link: /v1/resources/
-    linkText: 실습 자료실
+    linkText: 실습 자료 보기
 ---
 
 <div class="home-section">
 
-## 「비 오는 정류장」 한 편을 끝까지 만듭니다
+## 한 장면에서 90초 완성까지
 
-책 전체가 하나의 예제 작품을 이어서 만듭니다. 앞 장의 결과물이 다음 장의 재료가 됩니다.
+첫 장면을 만든 뒤 15~30초 구간을 연결합니다. 전체 흐름을 다듬고 제목과 소리를 더해 90초로 완성합니다. 이후에는 짧은 티저와 긴 영상, 개인 창작으로 이어집니다.
 
-<ol class="home-flow">
-  <li><a href="/v1/chapters/17-story.html">기획</a><small>씬 3개와 씬 대본</small></li>
-  <li><a href="/v1/chapters/20-characters.html">등장인물</a><small>수아·도윤과 배경</small></li>
-  <li><a href="/v1/chapters/24-storyboard.html">콘티</a><small>씬 구성·카메라·샷 이미지</small></li>
-  <li><a href="/v1/chapters/27-video-generation.html">영상 생성</a><small>테이크 비교와 재생성</small></li>
-  <li><a href="/v1/chapters/28-editing.html">편집</a><small>트림·전환·자막·음악</small></li>
-  <li><a href="/v1/chapters/30-export-publish.html">내보내기</a><small>렌더·다운로드·게시 요청</small></li>
-</ol>
+[6개 PART와 24개 장 목차](/v1/about/curriculum) · [실습 자료 준비 상태](/v1/resources/source-pack)
+
+현재 개정 원고와 작성용 양식을 공개하고 있어요. 원작 대조와 완성 예제 영상, 비교 이미지는 준비 중이에요. 실습을 시작하기 전에 자료 준비 상태를 확인해 주세요.
 
 </div>
