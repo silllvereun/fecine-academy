@@ -31,8 +31,27 @@ for(const [page,download] of [['workbook','workbook'],['checklists','checklists'
  const out=read('docs/public/downloads/v1/fecine-v1-'+download+(download==='prompts'?'.txt':'.md'))
  if(!out.includes(text))errors.push(page+' download differs')
 }
-const table=read('docs/v1/book/13.md')
-const lengths=[...table.matchAll(/\| \d\d:\d\d–\d\d:\d\d \| (\d+)초 \|/g)].map(m=>Number(m[1]))
-if(lengths.length!==6||lengths.reduce((a,b)=>a+b,0)!==90)errors.push('Trailer timeline must total 90 seconds')
+// A total of 90 seconds can still hide a gap or an overlap between two shots.
+function checkTimeline(name,rows,count){
+ const seconds=t=>Number(t.slice(0,2))*60+Number(t.slice(3))
+ const ends=[]
+ let cursor=0
+ for(const [,start,end,duration] of rows){
+  if(seconds(start)!==cursor||seconds(end)-cursor!==Number(duration)||Number(duration)<=0){
+   errors.push(name+' invalid interval '+start+'–'+end)
+  }
+  cursor=seconds(end)
+  ends.push(cursor)
+ }
+ if(ends.length!==count||cursor!==90)errors.push(name+' must have '+count+' rows ending at 90s')
+ return ends
+}
+const book=read('docs/v1/book/13.md')
+const workbook=read('docs/v1/resources/workbook.md')
+const intervals=/^\| (\d\d:[0-5]\d)–(\d\d:[0-5]\d) \| (\d+)초 \|/gm
+const sections=checkTimeline('Chapter 13',book.matchAll(intervals),6)
+const worksheet=checkTimeline('Worksheet',workbook.matchAll(/^\| (\d\d:[0-5]\d) \| (\d\d:[0-5]\d) \| (\d+)초 \|/gm),6)
+const shots=checkTimeline('Worked example',workbook.matchAll(/^\| \d\d \| (\d\d:[0-5]\d)–(\d\d:[0-5]\d) \| (\d+)초 \|/gm),16)
+if(sections.some((end,i)=>end!==worksheet[i]||!shots.includes(end)))errors.push('Workbook boundaries differ from chapter 13')
 if(errors.length){console.error(errors.join('\n'));process.exit(1)}
-console.log('Book checks: 24 chapters, downloads match, timeline 90s, retired content absent')
+console.log('Book checks: 24 chapters, downloads match, 6 sections and 16 shots aligned at 90s, retired content absent')

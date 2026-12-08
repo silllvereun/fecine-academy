@@ -18,8 +18,8 @@ const item = (text: string, link: string): DefaultTheme.SidebarItem => ({
 const sidebar: DefaultTheme.SidebarItem[] = [
  {text:'시작하기',items:[item('프롤로그','/v1/book/00'),item('교재 시작 안내','/guide/start'),item('마지막 용맥 90초 예고편','/guide/project'),item('목차와 학습 경로','/v1/about/curriculum')]},
  ...structure.parts.map(p=>({text:p.code+' '+p.name,collapsed:true,items:p.chapters.map(c=>item(c.title,c.link))})),
- {text:'실습 자료',items:[item('원작과 예제의 제공 상태','/v1/resources/source-pack'),item('워크북','/v1/resources/workbook'),item('프롬프트 작성 틀','/v1/resources/prompts'),item('첫 시도와 수정본 비교','/v1/resources/comparison'),item('완료 체크리스트','/v1/resources/checklists'),item('다운로드','/v1/resources/downloads')]},
- {text:'온라인 보충 안내',collapsed:true,items:[item('FECINE 제작 단계','/guide/service'),item('열람과 제작 비용','/guide/free'),item('영상 제작 기초','/v1/foundations/'),item('AI 제작의 기초','/v1/ai-basics/'),item('모델 선택','/v1/models/'),item('용어집','/v1/appendix/c-glossary'),item('뉴스와 연구 출처','/v1/resources/research')]},
+ {text:'실습 자료',items:[item('원작과 예제의 제공 상태','/v1/resources/source-pack'),item('워크북과 90초 편집 예시','/v1/resources/workbook'),item('문 앞 장면 네 컷','/v1/resources/image-references'),item('프롬프트 작성 틀','/v1/resources/prompts'),item('첫 시도와 수정본 비교','/v1/resources/comparison'),item('완료 체크리스트','/v1/resources/checklists'),item('다운로드','/v1/resources/downloads')]},
+ {text:'온라인 보충 안내',collapsed:true,items:[item('FECINE 제작 단계','/guide/service'),item('열람과 제작 비용','/guide/free'),item('영상 제작 기초','/v1/foundations/'),item('AI 제작의 기초','/v1/ai-basics/'),item('모델 선택','/v1/models/'),item('용어집','/v1/appendix/c-glossary'),item('참고문헌과 집필 근거','/v1/resources/research')]},
  {text:'교재 정보',collapsed:true,items:[item('책 소개','/v1/about/book'),item('개정 기록','/about/versions'),item('원고 현황','/about/status'),item('출판 전 확인','/about/verification'),item('수업 진행','/v1/instructor/'),item('제작 예산','/v1/instructor/budget'),item('본문 작성 기준','/about/template')]}
 ]
 

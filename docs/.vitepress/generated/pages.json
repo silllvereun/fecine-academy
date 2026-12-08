@@ -498,7 +498,7 @@
   },
   {
     "key": "v1/resources/research",
-    "title": "뉴스와 연구 출처",
+    "title": "참고문헌과 집필 근거",
     "link": "/v1/resources/research",
     "status": "published",
     "group": "보충 안내"
